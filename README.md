@@ -1,5 +1,5 @@
 # rp2040-macropad-sleep
-Sleep functionality for Macropod RP2040 on CP10 without the need for a wrapper
+Sleep functionality for Macropad RP2040 on CP10 without the need for a wrapper
 
 A modification of the Adafruit (Phil Burgess) Macropod 2040 that allows screen off functionality to prevent OLED burn in on the latest CP10 codebase.
 
