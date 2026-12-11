@@ -1,7 +1,9 @@
 # rp2040-macropad-sleep
-Sleep functionality for Macropad RP2040 on CP10 without the need for a wrapper
+Sleep functionality for Adafruit Macropad RP2040 on CP10 without the need for a wrapper
 
-A modification of the Adafruit (Phil Burgess) Macropod 2040 that allows screen off functionality to prevent OLED burn in on the latest CP10 codebase.
+https://www.adafruit.com/product/5128?srsltid=AY6E961ajxFQkns76kX_2LauUC5XHlN4ymS8uuEisriHLsiJaLf25O6I
+
+A modification of the Adafruit (Phil Burgess) Macropad 2040 launcher python code that allows screen off functionality to prevent OLED burn in on the latest CP10 codebase.
 
 - Doesn't need a wrapper - all done in code.py
 - Blanks the display and turns the lights out on the keys
